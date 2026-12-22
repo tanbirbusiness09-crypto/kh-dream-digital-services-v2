@@ -1,1 +1,3 @@
-# KH DREAM Digital & Business Solutions\n\n13 content pages: one overview and 12 service detail pages. Static HTML generated with Node.js; responsive CSS and JavaScript. Run npm run build; output is dist/. The preview is noindex until explicitly integrated into the main site. Pricing is custom quotation; public software demos are disabled. Quote/demo forms open the customer's email client. Technology marks identify example platforms, not official partnerships.\n
+ # KH DREAM Digital Services v2
+
+Run npm run build to generate the 13 content pages in dist/. Root redirects to the overview. Static HTML, CSS, JS; no API or public software demo. Contact requests open the customer's email application. Pricing remains quotation-based. Platform marks are examples, not partnership claims. Preview pages are noindex until integration.
